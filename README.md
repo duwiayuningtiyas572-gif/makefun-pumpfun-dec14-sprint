@@ -55,7 +55,11 @@ published 24-hour dev window:
   still nets +0.54 SOL, so the result is breadth, not one lucky mint.
 
 The dev window is one sample, not a forecast: the final is scored on a fresh
-6-hour window that does not exist yet.
+6-hour window that does not exist yet. Honest stress check: on 20 block
+surrogates rebuilt from the dev window (`grade-local --stress 20`) the median
+net PnL is −0.97 SOL (p10 −1.78, p90 −0.30; 20 of 20 lost money, dev score
+above 20 of 20) — the dev result depends on this window's particular coins,
+and a losing final is entirely possible.
 
 ## Layout
 
